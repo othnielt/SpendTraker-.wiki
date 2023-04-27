@@ -78,7 +78,7 @@ sequenceDiagram
     Note right of Browser: Browser renders the initial view of the Spend Budget app
 
     User->>Browser: Clicks "Add Expense" button
-    Browser->>Server: POST https://example.com/add_expense
+    Browser->>Server: POST https://spendTracker/add_expense
     activate Server
     Server-->>Database: Creates new expense document
     deactivate Server
@@ -86,7 +86,7 @@ sequenceDiagram
     Note right of Browser: Browser updates the view with the new expense added
 
     User->>Browser: Clicks "Add Expense with Receipt" button
-    Browser->>Server: POST https://example.com/add_expense_by_receipt, image data
+    Browser->>Server: POST https://spendTracker/add_expense_by_receipt, image data
     activate Server
     Server->>Veryfi_API: Sends image data
     activate Veryfi_API
@@ -98,7 +98,7 @@ sequenceDiagram
     Note right of Browser: Browser updates the view with the new expenses added
 
     User->>Browser: Clicks "View Expense" button
-    Browser->>Server: GET https://example.com/view_expense
+    Browser->>Server: GET https://spendTracker.com/view_expense
     activate Server
     Server-->>Browser: List of expenses for the selected budget
     deactivate Server
@@ -106,7 +106,7 @@ sequenceDiagram
     Note right of Browser: Browser displays the list of expenses for the selected budget
 
     User->>Browser: Clicks "Delete" button next to an expense
-    Browser->>Server: POST https://example.com/delete_expense
+    Browser->>Server: POST https://spendTracker.com/delete_expense
     activate Server
     Server-->>Database: Deletes the expense document
     deactivate Server
