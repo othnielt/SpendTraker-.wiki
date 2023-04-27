@@ -6,6 +6,10 @@ Spend Budget allows users to create budgets, add expenses to those budgets, and 
 
 To create an account, users need to provide their email and a password of at least 6 characters. Spend Budget uses Firebase Authentication to securely manage user accounts and store email addresses in the Firebase Firestore database. Once an account is created, users can log in to Spend Budget at any time using their email and password.
 
+
+<img width="242" alt="Capture d’écran, le 2023-04-27 à 14 13 28" src="https://user-images.githubusercontent.com/62716703/234954976-2458acc0-82fa-4af5-8bf1-66a6d504486d.png">
+
+
 # Creating a Budget
 
 After creating an account, users will enter the Spend Budget homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
