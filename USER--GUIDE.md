@@ -36,9 +36,11 @@ The Veryfi API processes the image data using OCR technology and returns a respo
 
 The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. The React application can then extract the relevant information from the response and display it to the user or use it to create new expenses in the database.
 
+<img width="673" alt="Capture d’écran, le 2023-04-27 à 14 19 42" src="https://user-images.githubusercontent.com/62716703/234956260-493d57f1-c623-45d9-a4df-09f420f211ba.png">
+
 Each budget is unique. When a budget of the same category is created, Spend Budget checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing category.
 
-<img width="673" alt="Capture d’écran, le 2023-04-27 à 14 19 42" src="https://user-images.githubusercontent.com/62716703/234956260-493d57f1-c623-45d9-a4df-09f420f211ba.png">
+
 
 
 # Creating an Expense
