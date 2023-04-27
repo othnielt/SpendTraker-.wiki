@@ -10,6 +10,10 @@ To create an account, users need to provide their email and a password of at lea
 <img width="242" alt="Capture d’écran, le 2023-04-27 à 14 13 28" src="https://user-images.githubusercontent.com/62716703/234954976-2458acc0-82fa-4af5-8bf1-66a6d504486d.png">
 
 
+
+<img width="300" alt="Capture d’écran, le 2023-04-27 à 14 14 25" src="https://user-images.githubusercontent.com/62716703/234955115-46f7f74b-fe19-4da1-8b4c-681479374c1b.png">
+
+
 # Creating a Budget
 
 After creating an account, users will enter the Spend Budget homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
