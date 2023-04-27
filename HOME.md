@@ -73,12 +73,7 @@ You don’t have to ever use eject. The curated feature set is suitable for smal
 ```mermaid
 
 sequenceDiagram
-    participant user
-    participant browser
-    participant server
-    participant database
-    participant veryfi_api
-
+   
     User->>Browser: Opens Spend Budget
     Browser->>Server: GET https://example.com/spa
     activate Server
