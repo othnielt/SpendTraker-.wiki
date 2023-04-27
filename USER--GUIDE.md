@@ -18,6 +18,12 @@ To create an account, users need to provide their email and a password of at lea
 
 After creating an account, users will enter the Spend Budget homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
 
+
+<img width="333" alt="Capture d’écran, le 2023-04-27 à 14 15 33" src="https://user-images.githubusercontent.com/62716703/234955428-dca085a7-d585-45d8-bd9f-5c491baa401d.png">
+
+
+
+
 # Manual Budget Creation
 To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend Budget will add the new budget to the user's existing category.
 
