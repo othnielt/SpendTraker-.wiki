@@ -38,6 +38,9 @@ The local server receives the JSON response from the Veryfi API and sends it bac
 
 Each budget is unique. When a budget of the same category is created, Spend Budget checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing category.
 
+<img width="673" alt="Capture d’écran, le 2023-04-27 à 14 19 42" src="https://user-images.githubusercontent.com/62716703/234956260-493d57f1-c623-45d9-a4df-09f420f211ba.png">
+
+
 # Creating an Expense
 
 Users can add expenses manually by providing a description and amount for each expense or automatically by uploading receipts.
