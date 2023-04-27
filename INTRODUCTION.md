@@ -24,8 +24,8 @@ Run npm start to start the application in development mode.
 ## Features
 
 * User authentication: Users can sign up and log in to the app to access their personal budget and expense data.
-* Budget creation: Users can create a new budget by specifying a name and maximum amount for their spending.
-* Expense tracking: Users can add new expenses to their budget by providing a description and amount for each expense.
+* Budget creation: Users can create a new budget either manually by specifying a name and maximum spending amount, or by uploading receipts.
+* Expense tracking:Users can add new expenses either manually or by uploading receipts to their budget by providing a description and amount for each expense.
 * Expense removal: Users can remove expenses from their budget by clicking on a button next to each expense.
 * Spending history: Users can view a history of their expenses over time, including the date, description, and amount for each expense.
 
@@ -70,4 +70,8 @@ Note: this is a one-way operation. Once you eject, you can’t go back!
 If you aren’t satisfied with the default build toolchain configuration, you can eject at any time. This command will remove the single build dependency from your project and copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except eject will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
 
 You don’t have to ever use eject. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready
+
+# API reference 
+
+https://www.veryfi.com 
 
