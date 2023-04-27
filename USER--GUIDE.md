@@ -1,6 +1,6 @@
 # Getting Started
 
-Overview
+# Overview
 Spend App is designed to help users take control of their finances and make more informed spending decisions. The app offers a wide range of features, including the ability to create budgets manually or automatically by uploading receipts, add expenses to those budgets, and track spending over time.
 
 Creating an Account and Logging In
