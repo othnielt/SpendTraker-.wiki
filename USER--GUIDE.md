@@ -60,3 +60,7 @@ Users can view all their expenses by clicking on the "View Expense" button. Each
 
 <img width="294" alt="Capture d’écran, le 2023-04-27 à 14 18 15" src="https://user-images.githubusercontent.com/62716703/234955951-6e7dbf44-36f2-4f48-a7d2-3480f475d94b.png">
 
+
+# Sequencial Diagram 
+
+
