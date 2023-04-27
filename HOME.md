@@ -123,5 +123,6 @@ sequenceDiagram
 
     Note right of Browser: Browser updates the view with the expense removed
 
+
 ```
 
