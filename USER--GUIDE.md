@@ -42,6 +42,9 @@ Each budget is unique. When a budget of the same category is created, Spend Budg
 
 Users can add expenses manually by providing a description and amount for each expense or automatically by uploading receipts.
 
+<img width="399" alt="Capture d’écran, le 2023-04-27 à 14 17 45" src="https://user-images.githubusercontent.com/62716703/234955815-f63f6c05-bd29-4bd9-9fa9-c8c1acb3e920.png">
+
+
  ## Manual Expense Creation
 Each budget card created has two buttons: one for viewing expenses and one for adding expenses manually. Users can create expenses by adding the expense description and the amount allocated to the expense. Once the "add" button is pressed, a new expense document is created in the database. Each expense contains a list of maps containing the expense amount, description, and budget ID. Users can view the list of expenses by clicking on "View Expense."
 
@@ -49,3 +52,6 @@ Each budget card created has two buttons: one for viewing expenses and one for a
 Users can create expenses by uploading a receipt as in the "Create budget by receipt" API. The Veryfi API returns a JSON response with all the expenses.
 
 Users can view all their expenses by clicking on the "View Expense" button. Each expense can be deleted by the user.
+
+<img width="294" alt="Capture d’écran, le 2023-04-27 à 14 18 15" src="https://user-images.githubusercontent.com/62716703/234955951-6e7dbf44-36f2-4f48-a7d2-3480f475d94b.png">
+
