@@ -1,21 +1,37 @@
-# Getting Started
-
 # Overview
-Spend App is designed to help users take control of their finances and make more informed spending decisions. The app offers a wide range of features, including the ability to create budgets manually or automatically by uploading receipts, add expenses to those budgets, and track spending over time.
 
- # Creating an Account and Logging In
-To create an account on Spend App, the user simply needs to provide their email address and a secure password of at least 6 characters. Spend App uses Firebase Authentication to securely manage user accounts and store email addresses in the Firebase Firestore database. Once an account is created, the user can log in to Spend App at any time using their email and password.
+Spend Budget allows users to create budgets, add expenses to those budgets, and track their spending to make more informed decisions.
+
+# Creating an Account and Logging In
+
+To create an account, users need to provide their email and a password of at least 6 characters. Spend Budget uses Firebase Authentication to securely manage user accounts and store email addresses in the Firebase Firestore database. Once an account is created, users can log in to Spend Budget at any time using their email and password.
 
 # Creating a Budget
-Spend App offers users the ability to create budgets manually or automatically by uploading receipts from purchases or household bills.
 
- ## Manual Budget Creation
+After creating an account, users will enter the Spend Budget homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
 
-To create a budget manually, the user simply provides a name for the budget and sets a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend App will add the new budget to the user's existing category.
+# Manual Budget Creation
+To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend Budget will add the new budget to the user's existing category.
 
- ## Automatic Budget Creation
+# Automatic Budget Creation
+To create a budget automatically, users can upload an image of a receipt to Spend Budget. The React application sends the image to a local server via an HTTP POST request, which includes the image data in base64 format and some credentials for the Veryfi API to authenticate the request.
 
-To create a budget automatically, the user uploads an image of a receipt to Spend App, which is then processed using OCR technology by the Veryfi API. Spend App then extracts relevant information from the JSON response, such as the merchant name, date, and line items, and uses it to create new expenses in the database.
+The local server uses the credentials to send another HTTP POST request to the Veryfi API, which includes the image data in base64 format and other relevant information, such as the currency and locale of the receipt.
+
+The Veryfi API processes the image data using OCR technology and returns a response in JSON format that includes information about the receipt, such as the merchant name, date, and line items.
+
+The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. The React application can then extract the relevant information from the response and display it to the user or use it to create new expenses in the database.
+
+Each budget is unique. When a budget of the same category is created, Spend Budget checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing category.
 
 # Creating an Expense
-Spend App allows users to add expenses manually by providing a description and amount for each expense. Alternatively, users can upload a receipt to automatically create expenses using the Veryfi API. Each expense document in the database contains a list of maps with the expense amount, description, and budget ID. Users can view their expenses by clicking the "View Expense" button and delete expenses as needed.
+
+Users can add expenses manually by providing a description and amount for each expense or automatically by uploading receipts.
+
+ ## Manual Expense Creation
+Each budget card created has two buttons: one for viewing expenses and one for adding expenses manually. Users can create expenses by adding the expense description and the amount allocated to the expense. Once the "add" button is pressed, a new expense document is created in the database. Each expense contains a list of maps containing the expense amount, description, and budget ID. Users can view the list of expenses by clicking on "View Expense."
+
+ ## Automatic Expense Creation
+Users can create expenses by uploading a receipt as in the "Create budget by receipt" API. The Veryfi API returns a JSON response with all the expenses.
+
+Users can view all their expenses by clicking on the "View Expense" button. Each expense can be deleted by the user.
