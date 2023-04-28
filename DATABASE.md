@@ -8,6 +8,7 @@ The users collection is used to store user information. Each document in the col
 
 ## Document Structure
 Each document in the users collection has the following structure:
+
 {
   
   email: string,
