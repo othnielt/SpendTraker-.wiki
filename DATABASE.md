@@ -27,15 +27,19 @@ Each document in the budget collection has the following structure:
 
 {
   maximum: number,
+
   name: string,
+
   expense: [
     {
       budgetId: string,
       description: string,
       amount: number
     },
+
     ...
   ]
+
 }
 
 * maximum: the maximum amount of money allocated for the budget
