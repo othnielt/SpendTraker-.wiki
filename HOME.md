@@ -16,9 +16,9 @@ In addition to its practical benefits, Spend Tracker is also a valuable tool for
 Overall, Spend Tracker is a powerful tool that can help users take control of their finances and make informed decisions about their spending. It is an excellent resource for anyone looking to improve their financial well-being and achieve their financial goals.
 ## Technologies Used
 
-* React.JS
+* React.js
 * Firebase
-* Node.JS
+* Node.js
 * Express.js
 * API 
 
