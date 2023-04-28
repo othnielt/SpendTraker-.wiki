@@ -30,7 +30,9 @@ Each document in the budget collection has the following structure:
 
   name: string,
 
-  expense: [
+  expense:
+
+ [
 
     {
 
