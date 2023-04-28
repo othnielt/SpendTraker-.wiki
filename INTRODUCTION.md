@@ -1,5 +1,10 @@
 <h1>Spend Tracker App </h1>
 
+
+
+![images-1](https://user-images.githubusercontent.com/62716703/235179529-50cc1124-9e50-4485-bbfd-ef1c5d72d309.png)
+
+
 <h1>Introduction</h1>
 
 Spend Tracker is an innovative web application developed for the CSI4900 course. It is designed to assist users in tracking their expenses and making more informed spending decisions. The app offers a variety of features, including the ability to create a budget, add expenses, and view spending history.
