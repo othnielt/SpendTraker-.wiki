@@ -37,6 +37,7 @@ Run npm start to start the application in development mode.
 * Expense tracking:Users can add new expenses either manually or by uploading receipts to their budget by providing a description and amount for each expense.
 * Expense removal: Users can remove expenses from their budget by clicking on a button next to each expense.
 * Spending history: Users can view a history of their expenses over time, including the date, description, and amount for each expense.
+* Notification: Users can receive notifications about their spending.
 
 ## Folder Structure
 
