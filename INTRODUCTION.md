@@ -34,7 +34,7 @@ Run npm start to start the application in development mode.
 * src/: Contains the main source code for the app.
   * App.js: Contains the main App component that renders the UI of the app.
   * index.js: Renders the App component to the DOM.
-  * Server.js 
+  * Server.js: Makes a call to the Veryfi API
   * Test/: contains firebase test
   * Components/: Contains the React components used to build the UI of the app.
   * Provider/: Contains the AuthContext and AuthProvider components used for user authentication.
