@@ -12,11 +12,11 @@ Here are the libraries and frameworks used in the development of our budget app:
 
 # React
 
- We use React in our budget app to create reusable UI components and manage the state of our application.
+ We use React.js in our budget app to create reusable UI components and manage the state of our application.
 
 # React Bootstrap
 
-React Bootstrap is a set of reusable components built using the Bootstrap framework. We use it to create responsive and mobile-first UI elements in our budget app.
+React Bootstrap is a set of reusable components built using the Bootstrap framework. We use it to create responsive and UI elements in our budget app.
 
 # Firebase
 
