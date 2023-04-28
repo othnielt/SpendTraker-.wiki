@@ -1,10 +1,10 @@
 # # Overview
 
-Spend Budget allows users to create budgets, add expenses to those budgets, and track their spending to make more informed decisions.
+Spend Tracker allows users to create budgets, add expenses to those budgets, and track their spending to make more informed decisions.
 
 # Creating an Account and Logging In
 
-To create an account, users need to provide their email and a password of at least 6 characters. Spend Budget uses Firebase Authentication to securely manage user accounts and store email addresses in the Firebase Firestore database. Once an account is created, users can log in to Spend Budget at any time using their email and password.
+To create an account, users need to provide their email and a password of at least 6 characters. Spend Traker uses Firebase Authentication to securely manage user accounts and store email addresses in the Firebase Firestore database. Once an account is created, users can log in to Spend Tracker at any time using their email and password.
 
 
 <img width="242" alt="Capture d’écran, le 2023-04-27 à 14 13 28" src="https://user-images.githubusercontent.com/62716703/234954976-2458acc0-82fa-4af5-8bf1-66a6d504486d.png">
@@ -16,7 +16,7 @@ To create an account, users need to provide their email and a password of at lea
 
 # Creating a Budget
 
-After creating an account, users will enter the Spend Budget homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
+After creating an account, users will enter the Spend Tracker homepage. Users can create budgets manually or automatically by uploading receipts from stores or household bills.
 
 
 <img width="333" alt="Capture d’écran, le 2023-04-27 à 14 15 33" src="https://user-images.githubusercontent.com/62716703/234955428-dca085a7-d585-45d8-bd9f-5c491baa401d.png">
@@ -25,20 +25,20 @@ After creating an account, users will enter the Spend Budget homepage. Users can
 
 
 # Manual Budget Creation
-To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend Budget will add the new budget to the user's existing category.
+To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend Traker will add the new budget to the user's existing category.
 
 # Automatic Budget Creation
-To create a budget automatically, users can upload an image of a receipt to Spend Budget. The React application sends the image to a local server via an HTTP POST request, which includes the image data in base64 format and some credentials for the Veryfi API to authenticate the request.
+To create a budget automatically, users can upload an image of a receipt to Spend Tracker. The React application sends the image to a local server via an HTTP POST request, which includes the image data in base64 format and some credentials for the Veryfi API to authenticate the request.
 
 The local server uses the credentials to send another HTTP POST request to the Veryfi API, which includes the image data in base64 format and other relevant information, such as the currency and locale of the receipt.
 
 The Veryfi API processes the image data using OCR technology and returns a response in JSON format that includes information about the receipt, such as the merchant name, date, and line items.
 
-The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. The React application can then extract the relevant information from the response and display it to the user or use it to create new expenses in the database.
+The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. Spend Tracker can then extract the relevant information from the response and display it to the user or use it to create new expenses in the database.
 
 <img width="673" alt="Capture d’écran, le 2023-04-27 à 14 19 42" src="https://user-images.githubusercontent.com/62716703/234956260-493d57f1-c623-45d9-a4df-09f420f211ba.png">
 
-Each budget is unique. When a budget of the same category is created, Spend Budget checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing category.
+Each budget is unique. When a budget of the same category is created, Spend Tracker checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing budget.
 
 
 
