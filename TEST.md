@@ -1,0 +1,7 @@
+
+
+To test Firebase functions, we use the @firebase/rules-unit-testing package, which allows us to load and test Firestore security rules and write unit tests for our Firebase functions. In this example, we have two functions: AddBudget and AddExpense. The former adds a budget document to the Firestore database, while the latter adds an expense document to an existing budget document in the database.
+
+To test these functions, we write two unit tests that follow the Arrange-Act-Assert (AAA) pattern. The first test checks whether the AddBudget function correctly adds a budget document to the database. It arranges the test data by setting up a fake currentUser, name, and max values. Then it acts by calling the AddBudget function with the test data. Finally, it asserts that the budget document was added to the database by checking the length of the returned budgets array and finding the added budget document in it.
+
+The second test follows a similar pattern but checks the AddExpense function. It arranges the test data by setting up a fake currentUser, budgetID, description, and amount values. Then it acts by calling the AddExpense function with the test data. Finally, it asserts that the expense document was added to the budget document in the database by checking the length of the returned budgets array, finding the budget document, and checking the length of its expense array and finding the added expense document in it.
