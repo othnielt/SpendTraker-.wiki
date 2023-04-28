@@ -18,7 +18,10 @@ Overall, Spend Tracker is a powerful tool that can help users take control of th
 
 ReactJS
 Firebase
-Getting Started
+NODE JS
+EXPRESS
+API 
+# Getting Started
 
 ## Clone the repository to your local machine.
 Open the terminal and navigate to the project directory.
