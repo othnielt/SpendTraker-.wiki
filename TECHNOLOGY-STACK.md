@@ -1,10 +1,10 @@
 Here are the libraries and frameworks used in the development of our budget app:
-* React
+* React.js
 * React Bootstrap
 * Firebase
 * Axios
 * Veryfi-SDK
-* Express
+* Express.js
 * Cors
 * Fs
 * Tmp-promise
