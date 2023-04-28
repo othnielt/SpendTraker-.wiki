@@ -19,7 +19,7 @@ Overall, Spend Tracker is a powerful tool that can help users take control of th
 * React.JS
 * Firebase
 * Node.JS
-*Express.js
+* Express.js
 * API 
 
 # Getting Started
