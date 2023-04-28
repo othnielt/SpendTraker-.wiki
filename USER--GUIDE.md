@@ -25,23 +25,19 @@ After creating an account, users will enter the Spend Tracker homepage. Users ca
 
 
 # Manual Budget Creation
-To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. If a budget of the same category already exists, Spend Traker will add the new budget to the user's existing category.
+To create a budget manually, users need to provide a name for the budget and set a maximum spending amount. When the "add" button is pressed, a new budget document is created in the database with the budget name and maximum spending amount. 
+Each budget is unique. When a budget of the same category is created, Spend Tracker checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing budget.
 
 # Automatic Budget Creation
-To create a budget automatically, users can upload an image of a receipt to Spend Tracker. The React application sends the image to a local server via an HTTP POST request, which includes the image data in base64 format and some credentials for the Veryfi API to authenticate the request.
+To create a budget automatically, users can upload an image of a receipt to Spend Tracker. The application sends the image to a local server via an HTTP POST request, which includes the image data in base64 format and some credentials for the Veryfi API to authenticate the request.
 
 The local server uses the credentials to send another HTTP POST request to the Veryfi API, which includes the image data in base64 format and other relevant information, such as the currency and locale of the receipt.
 
 The Veryfi API processes the image data using OCR technology and returns a response in JSON format that includes information about the receipt, such as the merchant name, date, and line items.
 
-The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. Spend Tracker can then extract the relevant information from the response and display it to the user or use it to create new expenses in the database.
+The local server receives the JSON response from the Veryfi API and sends it back to the React application via an HTTP response. Spend Tracker can then extract the relevant information from the response and create new expenses in the database.
 
 <img width="673" alt="Capture d’écran, le 2023-04-27 à 14 19 42" src="https://user-images.githubusercontent.com/62716703/234956260-493d57f1-c623-45d9-a4df-09f420f211ba.png">
-
-Each budget is unique. When a budget of the same category is created, Spend Tracker checks if this category already exists. If it exists in the user's budgets, then the new budget is added to the user's existing budget.
-
-
-
 
 # Creating an Expense
 
@@ -54,7 +50,8 @@ Users can add expenses manually by providing a description and amount for each e
 Each budget card created has two buttons: one for viewing expenses and one for adding expenses manually. Users can create expenses by adding the expense description and the amount allocated to the expense. Once the "add" button is pressed, a new expense document is created in the database. Each expense contains a list of maps containing the expense amount, description, and budget ID. Users can view the list of expenses by clicking on "View Expense."
 
  ## Automatic Expense Creation
-Users can create expenses by uploading a receipt as in the "Create budget by receipt" API. The Veryfi API returns a JSON response with all the expenses.
+
+When users upload a receipt, Spend Tracker utilizes the Veryfi API to extract all relevant expense information and return it in a JSON response. This allows for automated creation of expenses in the database.
 
 Users can view all their expenses by clicking on the "View Expense" button. Each expense can be deleted by the user.
 
@@ -63,9 +60,9 @@ Users can view all their expenses by clicking on the "View Expense" button. Each
 
 # Notification 
 
-In our budgeting application, we provide a notification feature to inform users when their expenditure exceeds the amount allocated to that budget. This notification is sent using the React-toastify library, which is a popular package for displaying notifications in React applications.
+In our application, we provide a notification feature to inform users when their expenditure exceeds the amount allocated to that budget. This notification is sent using the React-toastify library, which is a popular package for displaying notifications in React applications.
 
-When a user spends more than the allocated budget for a particular expense, our application triggers a function that checks the total amount spent against the maximum budget for that expense. If the amount spent is greater than the maximum budget, the application displays a notification using React-toastify.
+When a user spends more than the allocated budget for a particular expense, our application triggers a function that checks the total amount spent against the maximum budget. If the amount spent is greater than the maximum budget, the application displays a notification using React-toastify.
 
 The notification provides users with relevant information about the budget that has exceeded its limit. It includes the name of the budget and the percentage of the amount spent. This information helps users to quickly identify the issue and take appropriate action to manage their expenses.
 
