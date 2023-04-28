@@ -63,6 +63,17 @@ Users can view all their expenses by clicking on the "View Expense" button. Each
 
 # Notification 
 
+In our budgeting application, we provide a notification feature to inform users when their expenditure exceeds the amount allocated to that budget. This notification is sent using the React-toastify library, which is a popular package for displaying notifications in React applications.
+
+When a user spends more than the allocated budget for a particular expense, our application triggers a function that checks the total amount spent against the maximum budget for that expense. If the amount spent is greater than the maximum budget, the application displays a notification using React-toastify.
+
+The notification provides users with relevant information about the budget that has exceeded its limit. It includes the name of the budget and the percentage of the amount spent. This information helps users to quickly identify the issue and take appropriate action to manage their expenses.
+
+Our notification system is designed to be unobtrusive and informative. Users are notified only when they exceed their budget limits, and the notifications are displayed in a non-intrusive way, allowing users to continue using the application without interruption. Additionally, users can dismiss the notifications if they wish to do so.
+
+
+<img width="270" alt="Capture d’écran, le 2023-04-27 à 14 58 43" src="https://user-images.githubusercontent.com/62716703/235220249-331d3aa1-0ddf-4dc0-8097-32d3fd0b1150.png">
+
 
 
 
